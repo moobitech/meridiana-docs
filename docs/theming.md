@@ -161,6 +161,12 @@ The colors of a single event (`event.color`) arrive on that event as `--mer-even
 default theme reads them first and falls back to `--mer-default-event-*`. Never set `--mer-event-*`
 on `:root`: it would replace the fallback of every event without that color.
 
+An event with a `secondary` and no `text` does not keep the text of the theme, which goes with the
+theme's own background (light text on a dark event in dark mode): `--mer-event-text` becomes a dark
+(`#0a0a0a`) or a light (`#ffffff`) text, whichever has the higher WCAG contrast with that
+background (`readableTextOn` of the core). This works for `#rgb` and `#rrggbb` colors; for any other
+color (a name, `rgb()`, a variable), pass `text` yourself.
+
 The other live examples of these docs set a few tokens to match the site: zinc greys, a lighter
 tint for today, weekend names in the muted color, slightly tighter event times, and in Month the days
 of the other months at full opacity. Without them you get the default theme, as in the table above and the example at the top of this
@@ -243,7 +249,9 @@ React Native has no cascading text styles and no per-element CSS variables, so t
   `agendaItemText`. Text classes (`text-*`, `font-*`) go on the text slots.
 - **States** are `data-*` props with the value `true`, as Uniwind expects; the `data-today:` variants
   are written the same way.
-- **Event colors** are applied as styles, over the theme classes.
+- **Event colors** are applied as styles, over the theme classes (`eventColors(event)`): the
+  background and the bar on the box, `text` on the title, the time and the description. Without a
+  `text`, a `secondary` background gets a dark or a light text that reads on it, as on the web.
 
 The default native theme uses the color tokens of **gluestack-ui** (`bg-background`,
 `text-foreground`, `text-muted-foreground`, `border-border`, `bg-primary`, `bg-muted`,

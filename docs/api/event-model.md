@@ -43,7 +43,7 @@ const yoga: CalendarEvent<{ room: string }> = {
 | --- | --- | --- |
 | `primary` | `string` | The bar and the dot. On the web it arrives on the event as `--mer-event-border` and `--mer-event-color`. |
 | `secondary` | `string?` | The background (`--mer-event-bg`). |
-| `text` | `string?` | The text (`--mer-event-text`). |
+| `text` | `string?` | The text (`--mer-event-text`). Without it, an event with a `#rgb` or `#rrggbb` `secondary` gets a dark or a light text, whichever reads on that background (`readableTextOn`); other colors keep the text of the theme. |
 
 The default theme reads these variables first and falls back to `--mer-default-event-*`: see
 [Theming](../theming.md).

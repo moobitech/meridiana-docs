@@ -38,7 +38,8 @@ a finger, as the views use it for their menus).
 
 `@moobitech/meridiana-native` exports `useMeridianaOptions` from the React hooks, its theme
 (`meridianaNativeTheme`, `useNativeClasses(theme?)`, which merges a view's `theme` over the
-provider's), `flag(on)` (a `data-*` state with the value `true`, as Uniwind expects on iOS and
+provider's), `eventColors(event)` (the colors of an event as styles: `box`, `text`, `dot`, for your
+own event content), `flag(on)` (a `data-*` state with the value `true`, as Uniwind expects on iOS and
 Android), `cx(...classes)`, and the bottom-sheet menu of the views (`BottomSheetMenu`, `useBottomSheetMenu()`).
 
 ## Core

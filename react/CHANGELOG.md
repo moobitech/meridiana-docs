@@ -1,3 +1,19 @@
+## 0.4.8 (2026-12-01)
+
+### Features
+
+- **@moobitech/meridiana-core:** readableTextOn, a readable text on a color
+- **global:** license request form asks what each plan needs
+
+### Fixes
+
+- **@moobitech/meridiana-angular:** readable event text on the event background
+- **@moobitech/meridiana-react:** readable event text on the event background
+
+### Documentation
+
+- **global:** first release checklist updated
+
 ## 0.4.7 (2026-11-12)
 
 This was a version bump only for @moobitech/meridiana-react to align it with other projects, there were no code changes.

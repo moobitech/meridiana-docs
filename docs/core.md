@@ -95,6 +95,10 @@ Helpers: `moveEvent`, `resizeEvent` (apply a change by steps), `pointToSlot`,
 `meridianaDefaultTheme`, `createMeridianaTheme(slots, { base, mode })`, the `MeridianaSlot` type and
 `MERIDIANA_SLOT_STATES`. See [Theming](theming.md).
 
+`readableTextOn(color)` returns a dark (`#0a0a0a`) or a light (`#ffffff`) text, whichever has the
+higher WCAG contrast with a `#rgb` or `#rrggbb` background, and `undefined` for other colors. The
+views use it for an event with a `secondary` color and no `text`.
+
 ## License key
 
 `setLicenseKey(key)` sets the key; the providers call it for you. `getLicenseStatus({ product, app })`
